@@ -1,0 +1,12 @@
+{
+  "slug": "predicted-predictions-week-01",
+  "asset_class": "prediction",
+  "time_in_force": "gtc",
+  "symbols": [],
+  "size": {
+    "notional": "200.00"
+  },
+  "interval_sec": 86400,
+  "max_orders": 36,
+  "max_symbols": 6
+}
