@@ -1,12 +1,1 @@
-{
-  "slug": "predicted-predictions-week-01",
-  "asset_class": "prediction",
-  "time_in_force": "gtc",
-  "symbols": [],
-  "size": {
-    "notional": "200.00"
-  },
-  "interval_sec": 86400,
-  "max_orders": 36,
-  "max_symbols": 6
-}
+{"asset_class":"prediction","interval_sec":86400,"max_orders":36,"max_symbols":6,"size":{"notional":"200.00"},"slug":"predicted-predictions-week-01","symbols":["CUBAN_REGIME_FALLS_BY_DECEMBER_31_2027_YES.POLYMARKET","CUBAN_REGIME_FALLS_BY_JUNE_30_2027_YES.POLYMARKET","CUBAN_REGIME_FALLS_BY_JANUARY_31_2027_YES.POLYMARKET","B300_AVERAGE_RENTAL_PRICE_IN_JANUARY_202_2DEB5DEA_YES.POLYMARKET","ISRAEL_X_IRAN_CEASEFIRE_CONTINUES_THROUG_4D0D0E11_YES.POLYMARKET","LAL_ESP_BAR_2027_01_02_BAR_YES.POLYMARKET"],"time_in_force":"gtc"}
