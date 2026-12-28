@@ -74,7 +74,12 @@ def main() -> int:
         now = time.time()
         due = now - state["last_order_at"] >= CONFIG["interval_sec"]
         if due and state["placed"] < CONFIG["max_orders"]:
-            symbols = pick_symbols(key) if live else (CONFIG.get("symbols") or ["<picked-at-runtime>"])
+            try:
+                symbols = pick_symbols(key) if live else (CONFIG.get("symbols") or ["<picked-at-runtime>"])
+            except Exception as exc:  # transient network error: retry next loop
+                print(f"symbol pick failed, retrying: {exc}", file=sys.stderr, flush=True)
+                time.sleep(60)
+                continue
             for symbol in symbols:
                 state["n"] += 1
                 order = {
